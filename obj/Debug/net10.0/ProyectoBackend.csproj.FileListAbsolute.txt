@@ -164,3 +164,4 @@ E:\MEMORIN-PRO\estudios\ESTUDIOS-2025-2026\DESARROLLO-MULTIPLATAFORMA\BACKEND\.N
 E:\MEMORIN-PRO\estudios\ESTUDIOS-2025-2026\DESARROLLO-MULTIPLATAFORMA\BACKEND\.NET-WEB\plantilla-comun\ProyectoBackend\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
 E:\MEMORIN-PRO\estudios\ESTUDIOS-2025-2026\DESARROLLO-MULTIPLATAFORMA\BACKEND\.NET-WEB\plantilla-comun\ProyectoBackend\obj\Debug\net10.0\ProyectoBackend.csproj.AssemblyReference.cache
 E:\MEMORIN-PRO\estudios\ESTUDIOS-2025-2026\DESARROLLO-MULTIPLATAFORMA\BACKEND\.NET-WEB\plantilla-comun\ProyectoBackend\obj\Debug\net10.0\Proyecto.C1D594FE.Up2Date
+E:\MEMORIN-PRO\estudios\ESTUDIOS-2025-2026\DESARROLLO-MULTIPLATAFORMA\BACKEND\.NET-WEB\plantilla-comun\ProyectoBackend\obj\Debug\net10.0\ProyectoBackend.sourcelink.json
